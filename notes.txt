@@ -1,0 +1,73 @@
+-----------------------
+sftp joseph@ec2-54-208-38-36.compute-1.amazonaws.com
+put C:\Users\mym24\Desktop\GITHUB\503S\Module_2\calculator.php /home/joseph/public_html/calculator.php
+put C:\Users\mym24\Desktop\GITHUB\503S\Module_2\hello.txt /home/joseph/public_html/hello.txt
+put C:\Users\mym24\Desktop\GITHUB\503S\Module_2\styles.css /home/joseph/public_html/styles.css
+
+ssh joseph@ec2-54-208-38-36.compute-1.amazonaws.com
+
+
+-----------------------
+Q&A
+
+Q: Why are my radio buttons randomly indented, but only some of them? 
+A: There was an invisible character. idk why, but after deletion, the problem went away.
+
+Q: Why can't i make the up and down arrows go away on my number input boxes? I don't like them.
+A: ?
+
+
+Q: What is the desired effect of sending files to the browser? 
+A: Multimedia on select.php interfered with file display. Resolved.
+
+
+-----------------------
+Simple File Sharing Site
+Support login, uploading, viewing, deleting files by user.
+Will need a login page and a main page.
+
+
+-----------------------
+Grading Rubric
+1. Cloud Instance and Web Server
+    ✅SSH w/ customer username & SSH key proven
+    ✅Customer User Sudo-ability proven
+    ✅Correct timezone proven
+    ✅The UserDir Apache module is working.
+2. PHP Calculator
+    ✅Functionality + Edge Cases
+    ✅Radio Button Choices for Functions
+    ✅Calculator Page passes W3C HTML Validator
+    ✅README.md file in your individual repo with the link to your calculator on your instance
+3. Git Tutorial
+    ✅Two Screenshots showing the completion of the entire Git Tutorial
+4. File Sharing Site
+    File Management
+        ✅Files hidden until login
+        ✅All uploaded files are visible to user
+        ✅User can upload files
+        ✅User can delete files
+        ✅Directory Structure is hidden
+        ✅User can log out
+    Best Practices
+        ✅Code is well formatted and easy to read with proper comments
+        ✅Site follows FIEO
+        ✅All pages pass W3C Validator
+            ✅getfile.php
+            ✅login.php
+            ✅select.php - 
+            ✅sharer.php - is a script, not a page.
+            ✅uploader.php - Is a script, not a page. 
+            ✅view.php
+    Usability
+        ✅Site is intuitive to use and navigate
+        ✅Site is visually appealing
+5. Creative Portion
+    Add to README
+        ✅The link to your file sharing site. We need this to grade your work.
+        ✅brief description of what i did for my creative portion in README
+        ✅any additional login details needs for the TA in README
+	  ✅[1-17-2024 11:40a] Nicholas Kim and I spoke about this. We think this is enough for the 15 points.
+-----------------------
+Emojis
+⚠️✅❌
