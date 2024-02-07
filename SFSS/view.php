@@ -29,6 +29,7 @@ if (!isset($_SESSION['username'])){
         <h4>SELECT FILE</h4>
         <!-- Selection box populated with filenames of user's uploads. -->
         <select name = "filename" MULTIPLE SIZE = 6>  
+        <option value="" disabled >Files:</option>
         <?php foreach ($res as $filename): ?>
             <?php if (($filename == ".") || ($filename == "..")) continue; ?>
             <option value = <?= $filename; ?>><?= $filename; ?></option>
@@ -54,7 +55,8 @@ if (!isset($_SESSION['username'])){
     <label>Select a file to share: &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp Choose a Destination User:</label><br>    
         <!-- Selection box populated with filenames of user's uploads. -->
         <!--Select a file to share:-->
-            <select class='nextto' name = "share_what" MULTIPLE SIZE = 6>  
+            <select class='nextto' name = "share_what" MULTIPLE SIZE = 6>
+            <option value="" disabled >Files:</option>
                 <?php foreach ($res as $filename): ?>
                     <!-- exclude non-files -->
                     <?php if (($filename == ".") || ($filename == "..")) continue; ?>
