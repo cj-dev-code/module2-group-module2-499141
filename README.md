@@ -14,3 +14,6 @@ Possible Users:
 Camilla
 Joseph
 Nitaavi
+
+
+Added registration function
