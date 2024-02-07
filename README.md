@@ -10,4 +10,7 @@ to the destination user's directory, UNLESS the file is already present in
 the destination user's directory. Login to the destination user
 after sharing to confirm a shared file. (1.5 hr) (New command: copy) (New Command: file_exists)
 
-No additional login details
+Possible Users:
+Camilla
+Joseph
+Nitaavi
