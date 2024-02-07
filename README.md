@@ -2,7 +2,7 @@
 # CSE330
 499141 i-joseph
 
-Link to File Sharing Site: http://ec2-54-208-38-36.compute-1.amazonaws.com/login.php
+Link to File Sharing Site: http://ec2-54-208-38-36.compute-1.amazonaws.com/module_2/login.php
 
 A brief description of what you did for your creative portion:
 I implemented file sharing. Users can share a file with another user, which copies the shared file
@@ -10,4 +10,10 @@ to the destination user's directory, UNLESS the file is already present in
 the destination user's directory. Login to the destination user
 after sharing to confirm a shared file. (1.5 hr) (New command: copy) (New Command: file_exists)
 
-No additional login details
+Possible Users:
+Camilla
+Joseph
+Nitaavi
+
+
+Added registration function
