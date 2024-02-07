@@ -2,7 +2,7 @@
 # CSE330
 499141 i-joseph
 
-Link to File Sharing Site: http://ec2-54-208-38-36.compute-1.amazonaws.com/login.php
+Link to File Sharing Site: http://ec2-54-208-38-36.compute-1.amazonaws.com/module_2/login.php
 
 A brief description of what you did for your creative portion:
 I implemented file sharing. Users can share a file with another user, which copies the shared file
