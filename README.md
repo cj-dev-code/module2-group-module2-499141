@@ -17,3 +17,9 @@ Nitaavi
 
 
 Added registration function
+
+
+grading
+-4 unable to view png image
+-7.5 creative portion (awarded 7.5 for creative portion)
++2 visually appealing :)
